@@ -1,0 +1,1019 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MohammedAwol Seid Ahmed (Habib) — Full-Stack Developer &amp; Social Media Manager</title>
+  <meta
+    name="description"
+    content="Portfolio of MohammedAwol Seid Ahmed (Habib) — Full-Stack Web Developer building TypeScript, React, Node.js, and MERN applications, and Social Media Manager behind @suna_guy1 on TikTok."
+  />
+  <meta property="og:title" content="MohammedAwol Seid Ahmed (Habib) — Developer &amp; Social Media Manager" />
+  <meta
+    property="og:description"
+    content="Full-stack web applications, multilingual community platforms, and short-form social media strategy."
+  />
+  <meta property="og:type" content="website" />
+  <meta name="theme-color" content="#0B0B0F" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Scroll progress indicator -->
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+  <!-- Subtle ambient noise overlay -->
+  <div class="grain-overlay" aria-hidden="true"></div>
+
+  <!-- Navigation -->
+  <header class="site-header" id="siteHeader">
+    <div class="container nav-inner">
+      <a href="#top" class="brand" aria-label="MohammedAwol Seid Ahmed Home">
+        <span class="brand-mark">HA</span>
+        <span class="brand-text">
+          <span class="brand-name">Habib</span>
+          <span class="brand-sub">Dev &amp; Social</span>
+        </span>
+      </a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Primary navigation">
+        <a href="#work" class="nav-link">Work</a>
+        <a href="#social" class="nav-link">Social Media</a>
+        <a href="#capabilities" class="nav-link">Capabilities</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button
+          class="icon-btn"
+          id="themeToggle"
+          type="button"
+          aria-label="Switch color theme"
+          title="Toggle light / dark theme"
+        >
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+
+        <button class="btn btn-ghost btn-sm hide-mobile" id="printResumeNav" type="button">
+          Resume
+        </button>
+        <a href="#contact" class="btn btn-primary btn-sm">Hire Me</a>
+
+        <button
+          class="menu-toggle"
+          id="menuToggle"
+          type="button"
+          aria-label="Toggle navigation menu"
+          aria-expanded="false"
+          aria-controls="mobileDrawer"
+        >
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+    <nav class="mobile-nav" aria-label="Mobile navigation">
+      <a href="#work" class="mobile-nav-link">Selected Work</a>
+      <a href="#social" class="mobile-nav-link">Social Media</a>
+      <a href="#capabilities" class="mobile-nav-link">Capabilities</a>
+      <a href="#about" class="mobile-nav-link">About</a>
+      <a href="#contact" class="mobile-nav-link">Contact</a>
+      <div class="mobile-nav-footer">
+        <button class="btn btn-ghost btn-full" id="printResumeMobile" type="button">Print / Save Resume PDF</button>
+        <div class="mobile-social-row">
+          <a href="https://github.com/habibseidpc-art" target="_blank" rel="noopener noreferrer">GitHub</a>
+          <span>·</span>
+          <a href="https://www.tiktok.com/@suna_guy1" target="_blank" rel="noopener noreferrer">TikTok @suna_guy1</a>
+        </div>
+      </div>
+    </nav>
+  </div>
+
+  <main id="top">
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="hero-glow" aria-hidden="true"></div>
+      <div class="container hero-grid">
+        <div class="hero-copy reveal">
+          <div class="availability-pill">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            <span>Open for Jobs, Freelance &amp; Remote Roles</span>
+          </div>
+
+          <p class="hero-identity">
+            MohammedAwol Seid Ahmed <span class="accent-paren">(Habib)</span>
+          </p>
+
+          <h1 class="hero-title">
+            Building modern <em>web products</em> &amp; growing brands online.
+          </h1>
+
+          <p class="hero-description">
+            I combine <strong>full-stack web development</strong> (TypeScript, React, Node.js, PostgreSQL &amp; MERN)
+            with <strong>social media management</strong> as the creator behind
+            <a href="https://www.tiktok.com/@suna_guy1" target="_blank" rel="noopener noreferrer" class="inline-link">@suna_guy1</a>
+            — helping businesses ship fast websites and reach the audiences that matter.
+          </p>
+
+          <div class="hero-cta-row">
+            <a href="#work" class="btn btn-primary btn-lg">
+              <span>Explore My Work</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14M13 5l7 7-7 7"></path>
+              </svg>
+            </a>
+            <button class="btn btn-outline btn-lg" id="printResumeHero" type="button">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                <polyline points="14 2 14 8 20 8"></polyline>
+                <line x1="12" y1="18" x2="12" y2="12"></line>
+                <line x1="9" y1="15" x2="15" y2="15"></line>
+              </svg>
+              <span>Resume / CV</span>
+            </button>
+          </div>
+
+          <div class="hero-socials">
+            <a
+              href="https://github.com/habibseidpc-art"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="social-chip"
+            >
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12 .5C5.65.5.5 5.65.5 12a11.5 11.5 0 0 0 7.86 10.92c.58.11.79-.25.79-.56v-2.16c-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.28 1.18-3.09-.12-.29-.51-1.46.11-3.05 0 0 .97-.31 3.17 1.18a10.9 10.9 0 0 1 5.77 0c2.2-1.49 3.16-1.18 3.16-1.18.63 1.59.24 2.76.12 3.05.74.81 1.18 1.83 1.18 3.09 0 4.41-2.69 5.38-5.26 5.67.41.36.78 1.06.78 2.13v3.16c0 .31.21.68.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"></path>
+              </svg>
+              <span>github.com/habibseidpc-art</span>
+            </a>
+
+            <a
+              href="https://www.tiktok.com/@suna_guy1"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="social-chip"
+            >
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1-.1z"></path>
+              </svg>
+              <span>@suna_guy1</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal delay-1">
+          <div class="portrait-stage">
+            <div class="corner-mark corner-tl" aria-hidden="true"></div>
+            <div class="corner-mark corner-tr" aria-hidden="true"></div>
+            <div class="corner-mark corner-bl" aria-hidden="true"></div>
+            <div class="corner-mark corner-br" aria-hidden="true"></div>
+
+            <div class="portrait-frame">
+              <img
+                src="assets/habib-portrait.jpg"
+                alt="Portrait of MohammedAwol Seid Ahmed (Habib)"
+                class="portrait-img"
+                loading="eager"
+              />
+              <div class="portrait-vignette" aria-hidden="true"></div>
+            </div>
+
+            <div class="portrait-credentials">
+              <div class="cred-pill">
+                <span class="badge-icon amber">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <polyline points="16 18 22 12 16 6"></polyline>
+                    <polyline points="8 6 2 12 8 18"></polyline>
+                  </svg>
+                </span>
+                <div>
+                  <div class="badge-title">Full-Stack Engineer</div>
+                  <div class="badge-sub">React · Node</div>
+                </div>
+              </div>
+
+              <div class="cred-pill">
+                <span class="badge-icon teal">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M23 6l-9.5 9.5-5-5L1 18"></path>
+                    <path d="M17 6h6v6"></path>
+                  </svg>
+                </span>
+                <div>
+                  <div class="badge-title">Social Media Manager</div>
+                  <div class="badge-sub">TikTok @suna_guy1</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Tech & Discipline Marquee -->
+      <div class="marquee-wrap" aria-label="Skills and technologies">
+        <div class="marquee-track">
+          <span>TypeScript</span><i class="sep">✦</i>
+          <span>React 18 &amp; Vite</span><i class="sep">✦</i>
+          <span>Node.js &amp; Express</span><i class="sep">✦</i>
+          <span>PostgreSQL &amp; Prisma</span><i class="sep">✦</i>
+          <span>MongoDB &amp; MERN</span><i class="sep">✦</i>
+          <span>Tailwind CSS</span><i class="sep">✦</i>
+          <span>TikTok Strategy</span><i class="sep">✦</i>
+          <span>Short-Form Video</span><i class="sep">✦</i>
+          <span>Multilingual EN · AM · AR</span><i class="sep">✦</i>
+          <span>REST APIs &amp; JWT Auth</span><i class="sep">✦</i>
+          <!-- Duplicate for seamless loop -->
+          <span>TypeScript</span><i class="sep">✦</i>
+          <span>React 18 &amp; Vite</span><i class="sep">✦</i>
+          <span>Node.js &amp; Express</span><i class="sep">✦</i>
+          <span>PostgreSQL &amp; Prisma</span><i class="sep">✦</i>
+          <span>MongoDB &amp; MERN</span><i class="sep">✦</i>
+          <span>Tailwind CSS</span><i class="sep">✦</i>
+          <span>TikTok Strategy</span><i class="sep">✦</i>
+          <span>Short-Form Video</span><i class="sep">✦</i>
+          <span>Multilingual EN · AM · AR</span><i class="sep">✦</i>
+          <span>REST APIs &amp; JWT Auth</span><i class="sep">✦</i>
+        </div>
+      </div>
+    </section>
+
+    <!-- Verified Metrics Strip -->
+    <section class="stats-section" aria-label="Portfolio snapshot">
+      <div class="container">
+        <div class="stats-grid reveal">
+          <div class="stat-item">
+            <div class="stat-value" data-count="25">25</div>
+            <div class="stat-label">Public GitHub Repositories</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-value" data-count="6">6</div>
+            <div class="stat-label">Live Deployed Web Apps</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-value" data-count="3">3</div>
+            <div class="stat-label">Languages Built (EN · AM · AR)</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-value" data-count="2">2</div>
+            <div class="stat-label">Core Disciplines (Dev &amp; Social)</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Selected Work Section -->
+    <section class="section" id="work">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <p class="eyebrow">Selected Work</p>
+            <h2 class="section-title">Shipped websites &amp; <em>full-stack systems</em></h2>
+          </div>
+          <p class="section-lead">
+            Every project below is pulled straight from my real GitHub repositories — from role-based TypeScript portals to responsive client sites and interactive web apps.
+          </p>
+        </div>
+
+        <div class="filter-bar reveal" role="tablist" aria-label="Filter projects by category">
+          <button class="filter-btn active" data-filter="all" role="tab" aria-selected="true">All Projects <span>8</span></button>
+          <button class="filter-btn" data-filter="fullstack" role="tab" aria-selected="false">Full-Stack <span>2</span></button>
+          <button class="filter-btn" data-filter="webapp" role="tab" aria-selected="false">Interactive Apps <span>4</span></button>
+          <button class="filter-btn" data-filter="community" role="tab" aria-selected="false">Multilingual Web <span>2</span></button>
+        </div>
+
+        <div class="projects-grid" id="projectsGrid">
+          <!-- Card 1: Featured Full-Width -->
+          <article class="project-card featured reveal" data-category="fullstack" data-project="infaq">
+            <div class="project-preview preview-infaq">
+              <div class="browser-chrome">
+                <div class="dots"><i></i><i></i><i></i></div>
+                <span class="url-bar">infaq-pink.vercel.app</span>
+                <span class="live-badge">Live</span>
+              </div>
+              <div class="mock-infaq">
+                <div class="mock-sidebar">
+                  <div class="mock-logo">Infaq Portal</div>
+                  <div class="mock-nav-item active">Admin Dashboard</div>
+                  <div class="mock-nav-item">Teachers &amp; Students</div>
+                  <div class="mock-nav-item">Courses &amp; Materials</div>
+                  <div class="mock-nav-item">Scores &amp; Ranking</div>
+                  <div class="mock-nav-item">EN / አማ</div>
+                </div>
+                <div class="mock-main">
+                  <div class="mock-kpis">
+                    <div class="mock-kpi"><span>Roles</span><strong>Admin · Teacher · Student</strong></div>
+                    <div class="mock-kpi"><span>Database</span><strong>PostgreSQL + Prisma</strong></div>
+                    <div class="mock-kpi"><span>Auth</span><strong>JWT httpOnly</strong></div>
+                  </div>
+                  <div class="mock-bars">
+                    <div class="mock-bars-title">Student Ranking &amp; Assessment Overview</div>
+                    <div class="bar-row"><span>Class A</span><div class="bar"><b style="width:92%"></b></div><em>92%</em></div>
+                    <div class="bar-row"><span>Class B</span><div class="bar"><b style="width:84%"></b></div><em>84%</em></div>
+                    <div class="bar-row"><span>Class C</span><div class="bar"><b style="width:76%"></b></div><em>76%</em></div>
+                    <div class="bar-row"><span>Class D</span><div class="bar"><b style="width:88%"></b></div><em>88%</em></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="project-body">
+              <div class="project-meta">
+                <span class="project-tag tag-amber">Featured Full-Stack</span>
+                <span class="project-year">Dec 2026</span>
+              </div>
+              <h3 class="project-title">Infaq Jemma School Portal</h3>
+              <p class="project-summary">
+                Production full-stack school management platform with Admin, Teacher, and Student portals. Includes course management, PDF/video uploads via Cloudinary, score release workflows, CSV student ranking export, advice messaging, and bilingual English &amp; Amharic i18n.
+              </p>
+              <div class="tech-pills">
+                <span>TypeScript</span>
+                <span>React 18</span>
+                <span>Node.js</span>
+                <span>PostgreSQL</span>
+                <span>Prisma</span>
+                <span>Tailwind CSS</span>
+                <span>TanStack Query</span>
+              </div>
+              <div class="project-actions">
+                <button class="btn btn-primary btn-sm open-case-study" data-project="infaq" type="button">Case Study</button>
+                <a href="https://infaq-pink.vercel.app" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">Live Site ↗</a>
+                <a href="https://github.com/habibseidpc-art/Infaq" target="_blank" rel="noopener noreferrer" class="text-link">GitHub</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 2: Agriculture MERN -->
+          <article class="project-card reveal" data-category="fullstack" data-project="agri">
+            <div class="project-preview preview-agri">
+              <div class="browser-chrome">
+                <div class="dots"><i></i><i></i><i></i></div>
+                <span class="url-bar">github.com/habibseidpc-art/ip-assigment</span>
+              </div>
+              <div class="mock-agri">
+                <div class="agri-header">
+                  <strong>AgriConnect Advisory</strong>
+                  <span class="agri-pill">MERN Stack</span>
+                </div>
+                <div class="agri-chart">
+                  <svg viewBox="0 0 260 90" fill="none" aria-hidden="true">
+                    <defs>
+                      <linearGradient id="agriFill" x1="0" y1="0" x2="0" y2="1">
+                        <stop offset="0%" stop-color="#34D399" stop-opacity="0.38"></stop>
+                        <stop offset="100%" stop-color="#34D399" stop-opacity="0"></stop>
+                      </linearGradient>
+                    </defs>
+                    <path d="M0 72 C35 66, 50 48, 85 52 C120 56, 140 24, 178 30 C210 35, 228 16, 260 12 L260 90 L0 90 Z" fill="url(#agriFill)"></path>
+                    <path d="M0 72 C35 66, 50 48, 85 52 C120 56, 140 24, 178 30 C210 35, 228 16, 260 12" stroke="#34D399" stroke-width="2.5" stroke-linecap="round"></path>
+                    <circle cx="85" cy="52" r="3.5" fill="#34D399"></circle>
+                    <circle cx="178" cy="30" r="3.5" fill="#34D399"></circle>
+                    <circle cx="260" cy="12" r="3.5" fill="#34D399"></circle>
+                  </svg>
+                </div>
+                <div class="agri-tags">
+                  <span>Farmers</span>
+                  <span>Extension Officers</span>
+                  <span>Crop Charts</span>
+                </div>
+              </div>
+            </div>
+            <div class="project-body">
+              <div class="project-meta">
+                <span class="project-tag tag-green">Full-Stack MERN</span>
+                <span class="project-year">2026</span>
+              </div>
+              <h3 class="project-title">Agricultural Extension &amp; Crop Advisory</h3>
+              <p class="project-summary">
+                Full-stack MERN platform connecting farmers directly with agricultural extension officers, featuring Chart.js analytics, RESTful Express APIs, MongoDB Atlas, and JWT authentication.
+              </p>
+              <div class="tech-pills">
+                <span>React 18</span>
+                <span>Chart.js</span>
+                <span>Node.js</span>
+                <span>MongoDB</span>
+                <span>JWT</span>
+              </div>
+              <div class="project-actions">
+                <button class="btn btn-primary btn-sm open-case-study" data-project="agri" type="button">Case Study</button>
+                <a href="https://github.com/habibseidpc-art/ip-assigment" target="_blank" rel="noopener noreferrer" class="text-link">GitHub ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 3: Darul Furqan -->
+          <article class="project-card reveal delay-1" data-category="community" data-project="furqan">
+            <div class="project-preview preview-furqan">
+              <div class="browser-chrome">
+                <div class="dots"><i></i><i></i><i></i></div>
+                <span class="url-bar">dar-al-furquan.vercel.app</span>
+                <span class="live-badge">Live</span>
+              </div>
+              <div class="mock-furqan">
+                <div class="furqan-ar">دار الفرقان</div>
+                <div class="furqan-am">ዳር አል~ፉርቃን</div>
+                <div class="furqan-sub">Bilingual Education &amp; Qira'at Center</div>
+                <div class="furqan-cards">
+                  <div>Courses</div>
+                  <div>Schedule</div>
+                  <div>Contact</div>
+                </div>
+              </div>
+            </div>
+            <div class="project-body">
+              <div class="project-meta">
+                <span class="project-tag tag-amber">Multilingual Web</span>
+                <span class="project-year">Oct 2026</span>
+              </div>
+              <h3 class="project-title">Darul Furqan Center</h3>
+              <p class="project-summary">
+                Responsive educational center website crafted with dual Arabic &amp; Amharic branding, clear course navigation, hero storytelling, and a dedicated contact portal.
+              </p>
+              <div class="tech-pills">
+                <span>HTML5</span>
+                <span>CSS3</span>
+                <span>Arabic &amp; Amharic</span>
+                <span>Responsive</span>
+              </div>
+              <div class="project-actions">
+                <button class="btn btn-primary btn-sm open-case-study" data-project="furqan" type="button">Case Study</button>
+                <a href="https://dar-al-furquan.vercel.app" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">Live Site ↗</a>
+                <a href="https://github.com/habibseidpc-art/Darul_Furqan" target="_blank" rel="noopener noreferrer" class="text-link">GitHub</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 4: Amazon Clone -->
+          <article class="project-card reveal" data-category="webapp" data-project="amazon">
+            <div class="project-preview preview-amazon">
+              <div class="browser-chrome">
+                <div class="dots"><i></i><i></i><i></i></div>
+                <span class="url-bar">habibseidpc-art.github.io/My-Amazon-Project-use-js</span>
+                <span class="live-badge">Live</span>
+              </div>
+              <div class="mock-amazon">
+                <div class="amz-nav">
+                  <span>Storefront</span>
+                  <span>Cart <b>3</b></span>
+                  <span>Orders</span>
+                  <span>Tracking</span>
+                </div>
+                <div class="amz-grid">
+                  <div class="amz-item"><div class="amz-img"></div><span>Smart Product</span></div>
+                  <div class="amz-item"><div class="amz-img warm"></div><span>Checkout Flow</span></div>
+                  <div class="amz-item"><div class="amz-img cool"></div><span>Live Tracking</span></div>
+                </div>
+              </div>
+            </div>
+            <div class="project-body">
+              <div class="project-meta">
+                <span class="project-tag tag-blue">E-Commerce App</span>
+                <span class="project-year">Sep 2026</span>
+              </div>
+              <h3 class="project-title">Amazon-Style E-Commerce Store</h3>
+              <p class="project-summary">
+                Multi-page JavaScript e-commerce storefront featuring product catalog filtering, dynamic shopping cart state, checkout calculations, order history, and package tracking.
+              </p>
+              <div class="tech-pills">
+                <span>JavaScript ES6+</span>
+                <span>State Management</span>
+                <span>Multi-Page UI</span>
+                <span>CSS3</span>
+              </div>
+              <div class="project-actions">
+                <button class="btn btn-primary btn-sm open-case-study" data-project="amazon" type="button">Case Study</button>
+                <a href="https://habibseidpc-art.github.io/My-Amazon-Project-use-js/amazon.html" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">Live Site ↗</a>
+                <a href="https://github.com/habibseidpc-art/My-Amazon-Project-use-js" target="_blank" rel="noopener noreferrer" class="text-link">GitHub</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 5: Chatbot Project -->
+          <article class="project-card reveal delay-1" data-category="webapp" data-project="chatbot">
+            <div class="project-preview preview-chatbot">
+              <div class="browser-chrome">
+                <div class="dots"><i></i><i></i><i></i></div>
+                <span class="url-bar">habibseidpc-art.github.io/chatbot-project</span>
+                <span class="live-badge">Live</span>
+              </div>
+              <div class="mock-chat">
+                <div class="bubble user">Hi! Can you help me plan a website?</div>
+                <div class="bubble bot">Of course! Tell me your brand goal, pages, and target audience.</div>
+                <div class="bubble user">Portfolio + TikTok growth showcase.</div>
+                <div class="chat-input-mock"><span>Message assistant...</span><b class="send-dot">↑</b></div>
+              </div>
+            </div>
+            <div class="project-body">
+              <div class="project-meta">
+                <span class="project-tag tag-violet">Interactive App</span>
+                <span class="project-year">Nov 2026</span>
+              </div>
+              <h3 class="project-title">Interactive Chatbot Web App</h3>
+              <p class="project-summary">
+                Fast Vite-powered conversational interface designed for crisp message threading, responsive layout across mobile and desktop, and smooth user interaction.
+              </p>
+              <div class="tech-pills">
+                <span>React</span>
+                <span>Vite</span>
+                <span>JavaScript</span>
+                <span>Responsive CSS</span>
+              </div>
+              <div class="project-actions">
+                <button class="btn btn-primary btn-sm open-case-study" data-project="chatbot" type="button">Case Study</button>
+                <a href="https://habibseidpc-art.github.io/chatbot-project/" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">Live Site ↗</a>
+                <a href="https://github.com/habibseidpc-art/chatbot-project" target="_blank" rel="noopener noreferrer" class="text-link">GitHub</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 6: Juice Order Web -->
+          <article class="project-card reveal" data-category="webapp" data-project="juice">
+            <div class="project-preview preview-juice">
+              <div class="browser-chrome">
+                <div class="dots"><i></i><i></i><i></i></div>
+                <span class="url-bar">habibseidpc-art.github.io/Juice-order_web</span>
+                <span class="live-badge">Live</span>
+              </div>
+              <div class="mock-juice">
+                <div class="juice-title">Fresh Juice Cafe</div>
+                <div class="juice-sub">Build your perfect blend</div>
+                <div class="juice-swatches">
+                  <span style="background:#F59E0B">Mango</span>
+                  <span style="background:#EF4444">Berry</span>
+                  <span style="background:#10B981">Mint</span>
+                </div>
+              </div>
+            </div>
+            <div class="project-body">
+              <div class="project-meta">
+                <span class="project-tag tag-amber">Product UI</span>
+                <span class="project-year">Jul 2026</span>
+              </div>
+              <h3 class="project-title">Fresh Juice Cafe Ordering App</h3>
+              <p class="project-summary">
+                Playful interactive ordering experience where customers customize their own juice blends with real-time UI updates, clean typography, and smooth cart feedback.
+              </p>
+              <div class="tech-pills">
+                <span>HTML5</span>
+                <span>CSS3</span>
+                <span>Vanilla JS</span>
+                <span>Interactive UI</span>
+              </div>
+              <div class="project-actions">
+                <button class="btn btn-primary btn-sm open-case-study" data-project="juice" type="button">Case Study</button>
+                <a href="https://habibseidpc-art.github.io/Juice-order_web/juice-order/" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">Live Site ↗</a>
+                <a href="https://github.com/habibseidpc-art/Juice-order_web" target="_blank" rel="noopener noreferrer" class="text-link">GitHub</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 7: Darul Hadis Web -->
+          <article class="project-card reveal delay-1" data-category="community" data-project="hadis">
+            <div class="project-preview preview-hadis">
+              <div class="browser-chrome">
+                <div class="dots"><i></i><i></i><i></i></div>
+                <span class="url-bar">github.com/habibseidpc-art/DarulHadis-Web</span>
+              </div>
+              <div class="mock-hadis">
+                <div class="hadis-ar">دار الحديث</div>
+                <div class="hadis-am">ዳሩል ሀዲስ</div>
+                <div class="hadis-font">Amiri · Poppins · Responsive Layout</div>
+              </div>
+            </div>
+            <div class="project-body">
+              <div class="project-meta">
+                <span class="project-tag tag-green">Community Site</span>
+                <span class="project-year">Aug 2026</span>
+              </div>
+              <h3 class="project-title">Darul Hadis Web Platform</h3>
+              <p class="project-summary">
+                Clean educational community website pairing classic Arabic Amiri typography with modern Poppins UI and bilingual navigation for accessible student information.
+              </p>
+              <div class="tech-pills">
+                <span>HTML5</span>
+                <span>CSS3</span>
+                <span>Typography</span>
+                <span>Amharic &amp; Arabic</span>
+              </div>
+              <div class="project-actions">
+                <button class="btn btn-primary btn-sm open-case-study" data-project="hadis" type="button">Case Study</button>
+                <a href="https://github.com/habibseidpc-art/DarulHadis-Web" target="_blank" rel="noopener noreferrer" class="text-link">GitHub ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 8: Login Page UI -->
+          <article class="project-card reveal" data-category="webapp" data-project="login">
+            <div class="project-preview preview-login">
+              <div class="browser-chrome">
+                <div class="dots"><i></i><i></i><i></i></div>
+                <span class="url-bar">habibseidpc-art.github.io/login-page</span>
+                <span class="live-badge">Live</span>
+              </div>
+              <div class="mock-login">
+                <div class="login-card-mini">
+                  <div class="login-heading">Welcome back</div>
+                  <div class="login-field"></div>
+                  <div class="login-field"></div>
+                  <div class="login-btn-mini">Sign In</div>
+                </div>
+              </div>
+            </div>
+            <div class="project-body">
+              <div class="project-meta">
+                <span class="project-tag tag-blue">UI Craft</span>
+                <span class="project-year">Feb 2026</span>
+              </div>
+              <h3 class="project-title">Modern Authentication UI</h3>
+              <p class="project-summary">
+                Focused, polished authentication screen demonstrating balanced visual hierarchy, form styling, responsive centering, and crisp CSS micro-details.
+              </p>
+              <div class="tech-pills">
+                <span>HTML5</span>
+                <span>CSS3</span>
+                <span>Form Design</span>
+              </div>
+              <div class="project-actions">
+                <button class="btn btn-primary btn-sm open-case-study" data-project="login" type="button">Case Study</button>
+                <a href="https://habibseidpc-art.github.io/login-page/" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">Live Site ↗</a>
+                <a href="https://github.com/habibseidpc-art/login-page" target="_blank" rel="noopener noreferrer" class="text-link">GitHub</a>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="more-work reveal">
+          <p>Want to see all 25 repositories, experiments, and code commits?</p>
+          <a href="https://github.com/habibseidpc-art?tab=repositories" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
+            <span>Browse Full GitHub Profile</span>
+            <span>↗</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Social Media Manager Showcase -->
+    <section class="section section-tinted" id="social">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <p class="eyebrow">Social Media Management</p>
+            <h2 class="section-title">Content that stops the scroll <em>&amp; builds trust</em></h2>
+          </div>
+          <p class="section-lead">
+            Most developers can't market a product, and most marketers can't build a website. As a Social Media Manager behind <strong>@suna_guy1</strong>, I bring both to the table.
+          </p>
+        </div>
+
+        <div class="social-hub">
+          <!-- TikTok Profile Card -->
+          <div class="tiktok-card reveal">
+            <div class="tiktok-card-top">
+              <div class="tiktok-avatar-wrap">
+                <img src="assets/habib-portrait.jpg" alt="@suna_guy1 profile photo" class="tiktok-avatar" />
+                <span class="tiktok-badge" aria-hidden="true">♪</span>
+              </div>
+              <div>
+                <div class="tiktok-handle">@suna_guy1</div>
+                <div class="tiktok-name">MohammedAwol Seid Ahmed</div>
+                <div class="tiktok-role">TikTok Creator &amp; Social Media Manager</div>
+              </div>
+            </div>
+
+            <p class="tiktok-bio">
+              Managing short-form video calendars, audience-first storytelling, sharp hooks, and consistent visual branding built for discovery and real community engagement.
+            </p>
+
+            <div class="pillar-grid">
+              <div class="pillar-chip">
+                <strong>Hook-First Scripts</strong>
+                <span>3-second retention focus</span>
+              </div>
+              <div class="pillar-chip">
+                <strong>Short-Form Video</strong>
+                <span>TikTok, Reels &amp; Shorts</span>
+              </div>
+              <div class="pillar-chip">
+                <strong>Content Calendars</strong>
+                <span>Consistent weekly output</span>
+              </div>
+              <div class="pillar-chip">
+                <strong>Audience Growth</strong>
+                <span>Comments, DMs &amp; community</span>
+              </div>
+            </div>
+
+            <div class="tiktok-actions">
+              <a
+                href="https://www.tiktok.com/@suna_guy1"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-primary btn-sm"
+              >
+                Visit @suna_guy1 on TikTok ↗
+              </a>
+              <button class="btn btn-ghost btn-sm" id="copyHandleBtn" type="button">
+                Copy Handle
+              </button>
+            </div>
+          </div>
+
+          <!-- Interactive 4-Step Social Media Process -->
+          <div class="process-panel reveal delay-1">
+            <div class="process-tabs" role="tablist" aria-label="Social media workflow steps">
+              <button class="process-tab active" data-step="0" role="tab" aria-selected="true">
+                <span>01</span> Strategy
+              </button>
+              <button class="process-tab" data-step="1" role="tab" aria-selected="false">
+                <span>02</span> Scripting
+              </button>
+              <button class="process-tab" data-step="2" role="tab" aria-selected="false">
+                <span>03</span> Production
+              </button>
+              <button class="process-tab" data-step="3" role="tab" aria-selected="false">
+                <span>04</span> Growth
+              </button>
+            </div>
+
+            <div class="process-content" id="processContent" role="tabpanel">
+              <!-- Populated cleanly via JS -->
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Capabilities Section -->
+    <section class="section" id="capabilities">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <p class="eyebrow">Capabilities</p>
+            <h2 class="section-title">What I bring to <em>your team</em></h2>
+          </div>
+        </div>
+
+        <div class="capabilities-grid">
+          <article class="cap-card reveal">
+            <span class="cap-num">01</span>
+            <h3>Full-Stack Development</h3>
+            <p>
+              End-to-end web applications from relational and document database schemas to secure REST APIs and responsive React frontends.
+            </p>
+            <ul class="cap-list">
+              <li>TypeScript, Node.js &amp; Express.js</li>
+              <li>PostgreSQL, Prisma ORM &amp; MongoDB</li>
+              <li>JWT auth, httpOnly cookies &amp; Zod validation</li>
+              <li>File uploads, role-based dashboards &amp; CSV export</li>
+            </ul>
+          </article>
+
+          <article class="cap-card reveal delay-1">
+            <span class="cap-num">02</span>
+            <h3>Frontend &amp; Web Design</h3>
+            <p>
+              Mobile-first, fast, accessible websites with crisp typography, thoughtful motion, and multilingual support including Amharic and Arabic.
+            </p>
+            <ul class="cap-list">
+              <li>React 18, Vite, HTML5 &amp; modern CSS3</li>
+              <li>Tailwind CSS &amp; custom design systems</li>
+              <li>TanStack Query, Axios &amp; interactive charts</li>
+              <li>English, Amharic &amp; Arabic localization (i18n)</li>
+            </ul>
+          </article>
+
+          <article class="cap-card reveal delay-2">
+            <span class="cap-num">03</span>
+            <h3>Social Media Management</h3>
+            <p>
+              Turning passive scrollers into loyal followers and website visitors through structured content strategy, storytelling, and platform fluency.
+            </p>
+            <ul class="cap-list">
+              <li>TikTok, Instagram Reels &amp; short-form strategy</li>
+              <li>Content calendars, hooks &amp; caption copywriting</li>
+              <li>Community engagement &amp; brand consistency</li>
+              <li>Analytics review &amp; iterative growth testing</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- About & Journey Section -->
+    <section class="section section-tinted" id="about">
+      <div class="container about-grid">
+        <div class="about-copy reveal">
+          <p class="eyebrow">About Me</p>
+          <h2 class="section-title">A builder who loves both <em>code and connection.</em></h2>
+          <p>
+            I'm <strong>MohammedAwol Seid Ahmed</strong> — known online as <strong>Habib</strong>. I design and engineer modern websites that feel effortless to use, and I manage social media accounts that help ideas, products, and communities stand out.
+          </p>
+          <p>
+            My GitHub journey shows fast, hands-on execution: starting from foundational HTML/CSS interfaces, scaling into full-stack MERN and TypeScript/PostgreSQL systems with real authentication, dashboards, and multilingual support, while simultaneously developing an eye for attention and storytelling through TikTok (<a href="https://www.tiktok.com/@suna_guy1" target="_blank" rel="noopener noreferrer" class="inline-link">@suna_guy1</a>).
+          </p>
+          <p>
+            Whether you need a developer who can own a product feature end-to-end, a social media manager who understands digital products, or someone versatile enough to handle both on a lean team — I'm ready to contribute from day one.
+          </p>
+
+          <div class="about-highlights">
+            <div>
+              <span class="hl-label">Languages</span>
+              <strong>English · Amharic · Arabic</strong>
+            </div>
+            <div>
+              <span class="hl-label">Focus</span>
+              <strong>Full-Stack Dev &amp; Social Media</strong>
+            </div>
+            <div>
+              <span class="hl-label">Availability</span>
+              <strong>Immediate · Remote &amp; On-site</strong>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-card reveal delay-1">
+          <div class="timeline-title">2026 Build Progression</div>
+          <ol class="timeline">
+            <li>
+              <span class="t-date">Feb 2026</span>
+              <div>
+                <h4>Web Foundations &amp; UI Craft</h4>
+                <p>Built first responsive HTML/CSS sites, calculator utility, chat UI, and modern login screen.</p>
+              </div>
+            </li>
+            <li>
+              <span class="t-date">Apr – May 2026</span>
+              <div>
+                <h4>Full-Stack MERN Architecture</h4>
+                <p>Engineered the Agricultural Extension &amp; Crop Advisory System with React 18, Chart.js, Express, MongoDB &amp; JWT.</p>
+              </div>
+            </li>
+            <li>
+              <span class="t-date">Jul – Oct 2026</span>
+              <div>
+                <h4>E-Commerce &amp; Multilingual Portals</h4>
+                <p>Shipped Fresh Juice Cafe, JavaScript Amazon storefront clone, Darul Hadis, and Darul Furqan live on Vercel.</p>
+              </div>
+            </li>
+            <li>
+              <span class="t-date">Nov – Dec 2026</span>
+              <div>
+                <h4>Production TypeScript Systems</h4>
+                <p>Launched React/Vite Chatbot app and Infaq Jemma School Portal with PostgreSQL, Prisma, Cloudinary &amp; EN/AM i18n.</p>
+              </div>
+            </li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section" id="contact">
+      <div class="container contact-grid">
+        <div class="contact-copy reveal">
+          <p class="eyebrow">Get In Touch</p>
+          <h2 class="section-title">Let's build something <em>remarkable</em> together.</h2>
+          <p class="section-lead">
+            Hiring for a web developer, a social media manager, or a hybrid role? Send me a message and I'll get back to you quickly.
+          </p>
+
+          <div class="contact-links">
+            <a href="https://github.com/habibseidpc-art" target="_blank" rel="noopener noreferrer" class="contact-row">
+              <span class="c-label">GitHub</span>
+              <span class="c-val">github.com/habibseidpc-art ↗</span>
+            </a>
+            <a href="https://www.tiktok.com/@suna_guy1" target="_blank" rel="noopener noreferrer" class="contact-row">
+              <span class="c-label">TikTok</span>
+              <span class="c-val">@suna_guy1 ↗</span>
+            </a>
+            <button type="button" class="contact-row contact-row-btn" id="copyPortfolioEmailBtn">
+              <span class="c-label">Direct Email</span>
+              <span class="c-val" id="emailDisplay">Send via Contact Form →</span>
+            </button>
+          </div>
+        </div>
+
+        <form class="contact-form reveal delay-1" id="contactForm" novalidate>
+          <div class="form-row-2">
+            <div class="field">
+              <label for="senderName">Your Name</label>
+              <input type="text" id="senderName" name="name" placeholder="e.g. Sara Tadesse" required />
+            </div>
+            <div class="field">
+              <label for="senderEmail">Email Address</label>
+              <input type="email" id="senderEmail" name="email" placeholder="you@company.com" required />
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="inquiryType">I'm reaching out about</label>
+            <select id="inquiryType" name="type">
+              <option value="Full-Stack / Frontend Developer Role">Full-Stack / Frontend Developer Role</option>
+              <option value="Social Media Manager Role">Social Media Manager Role</option>
+              <option value="Freelance Website Build">Freelance Website Build</option>
+              <option value="Both Web Development &amp; Social Media">Both Web Development &amp; Social Media</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label for="senderMessage">Message</label>
+            <textarea
+              id="senderMessage"
+              name="message"
+              rows="4"
+              placeholder="Tell me about the role, project goals, or timeline..."
+              required
+            ></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-lg btn-full">
+            Send Message
+          </button>
+
+          <p class="form-feedback" id="formFeedback" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <strong>MohammedAwol Seid Ahmed</strong> <span>(Habib)</span>
+        <p>Full-Stack Web Developer &amp; Social Media Manager</p>
+      </div>
+      <div class="footer-links">
+        <a href="#work">Work</a>
+        <a href="#social">Social</a>
+        <a href="https://github.com/habibseidpc-art" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://www.tiktok.com/@suna_guy1" target="_blank" rel="noopener noreferrer">TikTok</a>
+        <a href="#top" class="back-top">Back to top ↑</a>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>© <span id="yearNow">2026</span> MohammedAwol Seid Ahmed (Habib). Crafted to get hired.</span>
+    </div>
+  </footer>
+
+  <!-- Case Study Modal -->
+  <div class="modal-backdrop" id="caseModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-sheet">
+      <button class="modal-close" id="modalClose" type="button" aria-label="Close case study">×</button>
+      <div id="modalBody"></div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <!-- Printable Resume Template (only visible when printing / saving PDF) -->
+  <section class="print-resume" aria-hidden="true">
+    <header class="pr-header">
+      <div>
+        <h1>MohammedAwol Seid Ahmed (Habib)</h1>
+        <p class="pr-subtitle">Full-Stack Web Developer &amp; Social Media Manager</p>
+      </div>
+      <div class="pr-links">
+        <div>GitHub: github.com/habibseidpc-art</div>
+        <div>TikTok: @suna_guy1</div>
+        <div id="printEmailLine"></div>
+      </div>
+    </header>
+    <div class="pr-block">
+      <h2>Profile</h2>
+      <p>Full-stack web developer with 25 public GitHub repositories across TypeScript, React 18, Node.js, PostgreSQL, Prisma, and the MERN stack, paired with hands-on social media management and short-form content strategy (@suna_guy1). Experienced in building multilingual web applications in English, Amharic, and Arabic.</p>
+    </div>
+    <div class="pr-block">
+      <h2>Key Technical Projects</h2>
+      <ul>
+        <li><strong>Infaq Jemma School Portal</strong> (infaq-pink.vercel.app) — Full-stack TypeScript school management platform (Admin, Teacher, Student roles) with React 18, Node.js/Express, PostgreSQL, Prisma ORM, JWT httpOnly auth, Cloudinary uploads, CSV ranking export, and English/Amharic i18n.</li>
+        <li><strong>Agricultural Extension &amp; Crop Advisory System</strong> — MERN stack application connecting farmers with agricultural extension officers using React 18, Chart.js, Node.js, Express, MongoDB Atlas, and JWT authentication.</li>
+        <li><strong>Darul Furqan Center</strong> (dar-al-furquan.vercel.app) — Responsive multilingual educational website featuring Arabic and Amharic branding and course navigation.</li>
+        <li><strong>Amazon-Style E-Commerce Storefront</strong> — Multi-page JavaScript e-commerce application with catalog, cart, checkout, order history, and tracking pages.</li>
+        <li><strong>Interactive Chatbot Web App &amp; Fresh Juice Cafe</strong> — Responsive React/Vite conversational interface and interactive custom product builder deployed on GitHub Pages.</li>
+      </ul>
+    </div>
+    <div class="pr-block">
+      <h2>Core Skills</h2>
+      <p><strong>Engineering:</strong> TypeScript, JavaScript (ES6+), React 18, Vite, Node.js, Express.js, PostgreSQL, Prisma ORM, MongoDB, Tailwind CSS, TanStack Query, Zod, JWT Auth, REST APIs, Git/GitHub, HTML5, CSS3.</p>
+      <p><strong>Social Media:</strong> TikTok content strategy, short-form video hooks &amp; scripting, content calendars, brand storytelling, community management, growth analytics.</p>
+      <p><strong>Languages:</strong> English, Amharic, Arabic.</p>
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
